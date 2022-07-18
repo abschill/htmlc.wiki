@@ -30,6 +30,8 @@ creates demo project in current directory, ready to be compiled
 html-chunk-loader ssg
 ```
 
+builds html files into the `public` directory 
+
 ## Install Project SSR Engine
 
 ```
