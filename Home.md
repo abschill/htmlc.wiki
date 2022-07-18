@@ -19,6 +19,17 @@ npm i -g html-chunk-loader
 yarn global add html-chunk-loader
 ```
 
+## cli quickstart
+```
+html-chunk-loader quickstart
+```
+creates demo project in current directory, ready to be compiled
+
+## command line compiler
+```
+html-chunk-loader ssg
+```
+
 ## Install Project SSR Engine
 
 ```
@@ -42,13 +53,4 @@ const { useLoader } = require('html-chunk-loader');
 ```ts
 import { useLoader } from 'html-chunk-loader';
 ```
-## cli quickstart
-```
-html-chunk-loader quickstart
-```
-creates demo project in current directory, ready to be compiled
 
-## command line compiler
-```
-html-chunk-loader ssg
-```
